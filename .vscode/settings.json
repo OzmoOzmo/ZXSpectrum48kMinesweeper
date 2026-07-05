@@ -1,0 +1,11 @@
+{
+  "files.associations": {
+    "*.asm": "asm"
+  },
+  "editor.tabSize": 4,
+  "editor.detectIndentation": false,
+  "files.exclude": {
+    "**/*.sna": true,
+    "**/*.tap": true
+  }
+}

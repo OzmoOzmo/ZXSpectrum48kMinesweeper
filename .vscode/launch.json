@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Build and Run ZX Spectrum",
+      "type": "pwa-node",
+      "request": "launch",
+      "preLaunchTask": "Build ZX Spectrum",
+      "noDebug": true,
+      "runtimeExecutable": "cmd.exe",
+      "args": ["/c", "${workspaceFolder}\\launch_fuse.bat"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen"
+    }
+  ]
+}
