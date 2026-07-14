@@ -24,7 +24,7 @@ Reveal all the unmined squares to win - game will restart with a larger number o
 
 ![ZX Spectrum Minesweeper](MSweep.png)
 
-Ambrose Clarke June 2025 as a Demo for Tog Retro Day Talk
+Ambrose Clarke June 2026 as a Demo for Tog Retro Day Talk
 
 
 Resources
